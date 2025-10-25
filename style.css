@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#initial-page, #bingo-page {
+  margin: 0 auto;
+  margin-top: 80px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 8px;
+  width: 300px;
+  max-width: calc(100% - 40px);
+}
+
+#ball-selection {
+  margin: 20px 0;
+}
+
+#ball-selection p {
+  margin-bottom: 10px;
+}
+
+#balls {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(5, 32px);
+  gap: 8px;
+}
+
+#draw-button {
+  margin-bottom: 20px;
+}
+
+#drawn-ball {
+  width: 48px;
+  height: 48px;
+  border-radius: 100%;
+  border: 2px solid #ccc;
+  background-color: #efefef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.ball {
+  width: 100%;
+  height: 32px;
+  border-radius: 100%;
+  border: 1px solid #ccc;
+  background-color: #efefef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: semi-bold;
+  font-size: 14px;
+}
+
+.drawn {
+  background-color: #007BFF;
+  color: white;
+}

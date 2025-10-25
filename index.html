@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bingo Number Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="initial-page">
+    <h1>Sorteador de Bingo</h1>
+
+    <div id="ball-selection">
+      <p>Selecione o número de bolas</p>
+
+      <input type="radio" id="ball-75" name="num-balls" value="75" checked>
+      <label for="ball-75">75 Bolas</label><br>
+      
+      <input type="radio" id="ball-90" name="num-balls" value="90">
+      <label for="ball-90">90 Bolas</label><br>
+    </div>
+
+    <button id="start-button">Iniciar Jogo</button>
+  </div>
+
+  <div id="bingo-page" class="hidden">
+    <h3>Bola Sorteada</h3>
+    <div id="drawn-ball">-</div>
+    <button id="draw-button">Sortear Bola</button>
+    <p>Bolas Sorteadas</p>
+    <div id="balls"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
